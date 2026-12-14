@@ -1,0 +1,22 @@
+{
+  "app_id": "u-8104929c",
+  "display_name": "每日打卡",
+  "version": "2.0.2",
+  "api": "2.18",
+  "entry": "index.lua",
+  "display": {
+    "orientation": "landscape"
+  },
+  "author": "Mark",
+  "description": "每天固定 6 项打卡（百题斩、数学解答练习、俄语每日词汇、俄语每日阅读、错题整理重做、地理每日一课），每天 5:00 自动重新开始。默认横屏：顶部显示时间与日期，点按事项打勾划掉，统计累计任务数、已完成数、完成比例和全勤天数；右上角小键可随时切换横竖屏。可设为锁屏，锁屏为横屏，完整显示时间、日期、统计与全部事项。",
+  "app_icon_s": "app_icon_check",
+  "lockscreen": {
+    "entry": "lockscreen.lua",
+    "interval_sec": 60
+  },
+  "preload_assets": [
+    "app_icon_check",
+    "app_icon_l"
+  ],
+  "app_icon_l": "app_icon_l"
+}

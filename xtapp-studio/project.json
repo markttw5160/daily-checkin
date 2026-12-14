@@ -1,0 +1,744 @@
+{
+  "format": "xtapp-studio-project-archive",
+  "version": 1,
+  "project": {
+    "sourceProjectId": "5a8a98a6-7c8f-467a-9ad4-916818aded0b",
+    "name": "每日打卡",
+    "device": "x4_pro",
+    "manifest": {
+      "app_id": "u-8104929c",
+      "display_name": "每日打卡",
+      "version": "2.0.2",
+      "api": "2.18",
+      "entry": "index.lua",
+      "display": {
+        "orientation": "landscape"
+      },
+      "author": "Mark",
+      "description": "每天固定 6 项打卡（百题斩、数学解答练习、俄语每日词汇、俄语每日阅读、错题整理重做、地理每日一课），每天 5:00 自动重新开始。默认横屏：顶部显示时间与日期，点按事项打勾划掉，统计累计任务数、已完成数、完成比例和全勤天数；右上角小键可随时切换横竖屏。可设为锁屏，锁屏为横屏，完整显示时间、日期、统计与全部事项。",
+      "app_icon_s": "app_icon_check",
+      "lockscreen": {
+        "entry": "lockscreen.lua",
+        "interval_sec": 60
+      },
+      "preload_assets": [
+        "app_icon_check",
+        "app_icon_l"
+      ],
+      "app_icon_l": "app_icon_l"
+    },
+    "assetRefs": {
+      "app_icon_check": {
+        "bpp": 1,
+        "contentHash": "fbf9fababf879a79a473b518dbbda2413b38bab8a57799be4eb40b17420a8aba",
+        "height": 88,
+        "key": "app_icon_check",
+        "origin": "generated",
+        "originalFileName": "app_icon_check.svg",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": true,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "source",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "floyd-steinberg",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "generatedInkInverted": false,
+          "generatedMatteMode": "tight",
+          "matteMode": "source-alpha",
+          "rotation": 0,
+          "scaleH": 88,
+          "scaleW": 88,
+          "threshold": 128
+        },
+        "rawMime": "image/svg+xml",
+        "updatedAt": 1795104142875,
+        "width": 88
+      },
+      "app_icon_l": {
+        "bpp": 1,
+        "contentHash": "ef28aa456992f8a9eb04ac475b1324480369d9d987e35738e7663c18bf729d04",
+        "height": 150,
+        "key": "app_icon_l",
+        "origin": "uploaded",
+        "originalFileName": "app_icon_l.png",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": false,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "device",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "threshold",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "matteMode": "rectangle",
+          "rotation": 0,
+          "scaleH": 150,
+          "scaleW": 200,
+          "threshold": 128
+        },
+        "rawMime": "image/png",
+        "updatedAt": 1795155082412,
+        "width": 200
+      },
+      "app_icon_s": {
+        "bpp": 1,
+        "contentHash": "bd984d51360fac5d23cdf8bf7bb64c43e413e315cfcf32c108accd6b6d21958b",
+        "height": 88,
+        "key": "app_icon_s",
+        "width": 88
+      },
+      "clk0": {
+        "bpp": 1,
+        "contentHash": "66e5d6e6c28cf4c47441c1d3577f2cae07b2fd2ab4751741fab25d37d83923c3",
+        "height": 54,
+        "key": "clk0",
+        "width": 41
+      },
+      "clk1": {
+        "bpp": 1,
+        "contentHash": "4ac958fad3cc7f2a0655a8b667fc71a0cd71451e0f166bcd768fc962a9cbc4d1",
+        "height": 54,
+        "key": "clk1",
+        "width": 28
+      },
+      "clk2": {
+        "bpp": 1,
+        "contentHash": "d5e348cb770cdfa7666687a7ec8ccb5dc9d2ac535d4c6ea1559bed66556457c1",
+        "height": 54,
+        "key": "clk2",
+        "width": 39
+      },
+      "clk3": {
+        "bpp": 1,
+        "contentHash": "d2f75b92f72e06042aea3fd7030f425188a001884da879279389ac25f35f8c4e",
+        "height": 54,
+        "key": "clk3",
+        "width": 40
+      },
+      "clk4": {
+        "bpp": 1,
+        "contentHash": "736b9cdc08902acf18c0851c35259133bdb3fd26cece81cdff7b26a6d7e5101d",
+        "height": 54,
+        "key": "clk4",
+        "width": 45
+      },
+      "clk5": {
+        "bpp": 1,
+        "contentHash": "22305516396480e2481ff1b62bf42bea3e784dfaf67fea8a0c827f262be7fe9b",
+        "height": 54,
+        "key": "clk5",
+        "width": 40
+      },
+      "clk6": {
+        "bpp": 1,
+        "contentHash": "82d3c0d8702b892a49f1b6e578394ac86317128b80654a95ce11e5bdcfa46e6c",
+        "height": 54,
+        "key": "clk6",
+        "width": 40
+      },
+      "clk7": {
+        "bpp": 1,
+        "contentHash": "2f41381949404c2a4f1a686c1c86c7348c9c743b2e7d9ceb3c4242d66c30216f",
+        "height": 54,
+        "key": "clk7",
+        "width": 39
+      },
+      "clk8": {
+        "bpp": 1,
+        "contentHash": "508e3613be5b0d8bf0563b72d1157f495582ba2bc89b14ee5ed9c41c98b76ac9",
+        "height": 54,
+        "key": "clk8",
+        "width": 41
+      },
+      "clk9": {
+        "bpp": 1,
+        "contentHash": "88ec2944fb71e51f2bd77151621ba8ea34c741fcf20c08623332a42d124fb76b",
+        "height": 54,
+        "key": "clk9",
+        "width": 40
+      },
+      "clkc": {
+        "bpp": 1,
+        "contentHash": "227651e36ddd3208711e07813d7bca4a3e320f38d47a70196c04158874d303b8",
+        "height": 39,
+        "key": "clkc",
+        "width": 13
+      },
+      "inbox": {
+        "bpp": 1,
+        "contentHash": "dd7fcd5fbd73cc192e2ece47acc80202d88be3c505126a06552c91deb4760fe2",
+        "height": 84,
+        "key": "inbox",
+        "width": 104
+      },
+      "bar_en": {
+        "key": "bar_en",
+        "width": 480,
+        "height": 44,
+        "bpp": 1,
+        "contentHash": "332403056f9dde6aa5037c791693617d8e486f316217e0aa0f9cdfbd02c91a20"
+      },
+      "bar_zh": {
+        "key": "bar_zh",
+        "width": 480,
+        "height": 44,
+        "bpp": 1,
+        "contentHash": "e9fd8860fe83aa6f51a7e827d4f82fb471c9b58839dddc625644c2d80408eaf0"
+      },
+      "chk_b": {
+        "key": "chk_b",
+        "width": 30,
+        "height": 30,
+        "bpp": 1,
+        "contentHash": "802a3d9776560ef5bd8013c53af573ef40d742169886d62a807d7ab664b65154"
+      },
+      "chk_w": {
+        "key": "chk_w",
+        "width": 30,
+        "height": 30,
+        "bpp": 1,
+        "contentHash": "59369c1ef9a07975f57c3183d826e9ec3db643d394aa85ea2dc8d35bf76d7094"
+      },
+      "ckd": {
+        "key": "ckd",
+        "width": 28,
+        "height": 28,
+        "bpp": 1,
+        "contentHash": "795b52712ad89b02966ad92251521c8c1a2d7caa49145eedd579d3aeb150e98e"
+      },
+      "ckd_i": {
+        "key": "ckd_i",
+        "width": 28,
+        "height": 28,
+        "bpp": 1,
+        "contentHash": "93cbd91f6d2aff73aa2e875b674b03039520568ea6c2b4736b855ea75089ec42"
+      },
+      "hdr_lck": {
+        "key": "hdr_lck",
+        "width": 60,
+        "height": 60,
+        "bpp": 1,
+        "contentHash": "7c9f5143dc219b3519ab3375f8494d4256b45acb42d6cd960e78458911b41697"
+      },
+      "hdr_lck_i": {
+        "key": "hdr_lck_i",
+        "width": 60,
+        "height": 60,
+        "bpp": 1,
+        "contentHash": "97910f7f835e0617df64f42159915e669d179610694fc7018a67e3698ec53049"
+      },
+      "hdr_lckc": {
+        "key": "hdr_lckc",
+        "width": 60,
+        "height": 60,
+        "bpp": 1,
+        "contentHash": "1dbd265882ca00ab85bedea9a9edc0dc4a02d838135f33d4956318e2d0b982c9"
+      },
+      "hdr_lckc_i": {
+        "key": "hdr_lckc_i",
+        "width": 60,
+        "height": 60,
+        "bpp": 1,
+        "contentHash": "09467cc3ae7c028ecb798aaefd0eb77407e7a9e4fe3a662413bb063a53836db7"
+      },
+      "hdr_mgr": {
+        "key": "hdr_mgr",
+        "width": 60,
+        "height": 60,
+        "bpp": 1,
+        "contentHash": "892ea8a7c31583f71a861c5b6cc1747a232362be01fe59f4d3f4ebf02cec6085"
+      },
+      "hdr_mgr_i": {
+        "key": "hdr_mgr_i",
+        "width": 60,
+        "height": 60,
+        "bpp": 1,
+        "contentHash": "2d60f0e55a0638bcd6a965e554a6151a588ef4a7f081791e5d7409b30ead9852"
+      },
+      "inbox_c": {
+        "key": "inbox_c",
+        "width": 104,
+        "height": 84,
+        "bpp": 1,
+        "contentHash": "bfdee907c472218ca4297d76c990af1c857d329766f40393b4d7b73d7f442b79"
+      },
+      "plus": {
+        "key": "plus",
+        "width": 36,
+        "height": 36,
+        "bpp": 1,
+        "contentHash": "d0f513871b6f449438521442bc2ae64d479fe63cbf7208e44d03d13a240c22b7"
+      },
+      "plus_i": {
+        "key": "plus_i",
+        "width": 36,
+        "height": 36,
+        "bpp": 1,
+        "contentHash": "ec863296baafc1f6acc3be6fa06df8798d6754d0bf3978cc1ab9c03101ab6a2a"
+      }
+    },
+    "folders": [],
+    "presentation": {
+      "storeCover": {
+        "key": "store_cover",
+        "mime": "image/jpeg",
+        "width": 0,
+        "height": 0,
+        "path": "presentation/store_cover.jpg"
+      }
+    }
+  },
+  "sourceFiles": [
+    "index.lua",
+    "lockscreen.lua",
+    "manifest.json",
+    "shared.lua"
+  ],
+  "assets": [
+    {
+      "key": "app_icon_check",
+      "width": 88,
+      "height": 88,
+      "bpp": 1,
+      "contentHash": "fbf9fababf879a79a473b518dbbda2413b38bab8a57799be4eb40b17420a8aba",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": true,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "source",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "floyd-steinberg",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "generatedInkInverted": false,
+        "generatedMatteMode": "tight",
+        "matteMode": "source-alpha",
+        "rotation": 0,
+        "scaleH": 88,
+        "scaleW": 88,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/app_icon_check.xic",
+      "rawPath": "assets/raw/app_icon_check.bin",
+      "rawType": "image/svg+xml",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "app_icon_l",
+      "width": 200,
+      "height": 150,
+      "bpp": 1,
+      "contentHash": "ef28aa456992f8a9eb04ac475b1324480369d9d987e35738e7663c18bf729d04",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": false,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "device",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "threshold",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "matteMode": "rectangle",
+        "rotation": 0,
+        "scaleH": 150,
+        "scaleW": 200,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/app_icon_l.xic",
+      "rawPath": "assets/raw/app_icon_l.png",
+      "rawType": "image/png",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "app_icon_s",
+      "width": 88,
+      "height": 88,
+      "bpp": 1,
+      "contentHash": "bd984d51360fac5d23cdf8bf7bb64c43e413e315cfcf32c108accd6b6d21958b",
+      "process": {},
+      "xicPath": "assets/xic/app_icon_s.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "bar_en",
+      "width": 480,
+      "height": 44,
+      "bpp": 1,
+      "contentHash": "332403056f9dde6aa5037c791693617d8e486f316217e0aa0f9cdfbd02c91a20",
+      "process": {},
+      "xicPath": "assets/xic/bar_en.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "bar_zh",
+      "width": 480,
+      "height": 44,
+      "bpp": 1,
+      "contentHash": "e9fd8860fe83aa6f51a7e827d4f82fb471c9b58839dddc625644c2d80408eaf0",
+      "process": {},
+      "xicPath": "assets/xic/bar_zh.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "chk_b",
+      "width": 30,
+      "height": 30,
+      "bpp": 1,
+      "contentHash": "802a3d9776560ef5bd8013c53af573ef40d742169886d62a807d7ab664b65154",
+      "process": {},
+      "xicPath": "assets/xic/chk_b.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "chk_w",
+      "width": 30,
+      "height": 30,
+      "bpp": 1,
+      "contentHash": "59369c1ef9a07975f57c3183d826e9ec3db643d394aa85ea2dc8d35bf76d7094",
+      "process": {},
+      "xicPath": "assets/xic/chk_w.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "ckd",
+      "width": 28,
+      "height": 28,
+      "bpp": 1,
+      "contentHash": "795b52712ad89b02966ad92251521c8c1a2d7caa49145eedd579d3aeb150e98e",
+      "process": {},
+      "xicPath": "assets/xic/ckd.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "ckd_i",
+      "width": 28,
+      "height": 28,
+      "bpp": 1,
+      "contentHash": "93cbd91f6d2aff73aa2e875b674b03039520568ea6c2b4736b855ea75089ec42",
+      "process": {},
+      "xicPath": "assets/xic/ckd_i.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "clk0",
+      "width": 41,
+      "height": 54,
+      "bpp": 1,
+      "contentHash": "66e5d6e6c28cf4c47441c1d3577f2cae07b2fd2ab4751741fab25d37d83923c3",
+      "process": {},
+      "xicPath": "assets/xic/clk0.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "clk1",
+      "width": 28,
+      "height": 54,
+      "bpp": 1,
+      "contentHash": "4ac958fad3cc7f2a0655a8b667fc71a0cd71451e0f166bcd768fc962a9cbc4d1",
+      "process": {},
+      "xicPath": "assets/xic/clk1.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "clk2",
+      "width": 39,
+      "height": 54,
+      "bpp": 1,
+      "contentHash": "d5e348cb770cdfa7666687a7ec8ccb5dc9d2ac535d4c6ea1559bed66556457c1",
+      "process": {},
+      "xicPath": "assets/xic/clk2.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "clk3",
+      "width": 40,
+      "height": 54,
+      "bpp": 1,
+      "contentHash": "d2f75b92f72e06042aea3fd7030f425188a001884da879279389ac25f35f8c4e",
+      "process": {},
+      "xicPath": "assets/xic/clk3.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "clk4",
+      "width": 45,
+      "height": 54,
+      "bpp": 1,
+      "contentHash": "736b9cdc08902acf18c0851c35259133bdb3fd26cece81cdff7b26a6d7e5101d",
+      "process": {},
+      "xicPath": "assets/xic/clk4.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "clk5",
+      "width": 40,
+      "height": 54,
+      "bpp": 1,
+      "contentHash": "22305516396480e2481ff1b62bf42bea3e784dfaf67fea8a0c827f262be7fe9b",
+      "process": {},
+      "xicPath": "assets/xic/clk5.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "clk6",
+      "width": 40,
+      "height": 54,
+      "bpp": 1,
+      "contentHash": "82d3c0d8702b892a49f1b6e578394ac86317128b80654a95ce11e5bdcfa46e6c",
+      "process": {},
+      "xicPath": "assets/xic/clk6.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "clk7",
+      "width": 39,
+      "height": 54,
+      "bpp": 1,
+      "contentHash": "2f41381949404c2a4f1a686c1c86c7348c9c743b2e7d9ceb3c4242d66c30216f",
+      "process": {},
+      "xicPath": "assets/xic/clk7.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "clk8",
+      "width": 41,
+      "height": 54,
+      "bpp": 1,
+      "contentHash": "508e3613be5b0d8bf0563b72d1157f495582ba2bc89b14ee5ed9c41c98b76ac9",
+      "process": {},
+      "xicPath": "assets/xic/clk8.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "clk9",
+      "width": 40,
+      "height": 54,
+      "bpp": 1,
+      "contentHash": "88ec2944fb71e51f2bd77151621ba8ea34c741fcf20c08623332a42d124fb76b",
+      "process": {},
+      "xicPath": "assets/xic/clk9.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "clkc",
+      "width": 13,
+      "height": 39,
+      "bpp": 1,
+      "contentHash": "227651e36ddd3208711e07813d7bca4a3e320f38d47a70196c04158874d303b8",
+      "process": {},
+      "xicPath": "assets/xic/clkc.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "hdr_lck",
+      "width": 60,
+      "height": 60,
+      "bpp": 1,
+      "contentHash": "7c9f5143dc219b3519ab3375f8494d4256b45acb42d6cd960e78458911b41697",
+      "process": {},
+      "xicPath": "assets/xic/hdr_lck.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "hdr_lck_i",
+      "width": 60,
+      "height": 60,
+      "bpp": 1,
+      "contentHash": "97910f7f835e0617df64f42159915e669d179610694fc7018a67e3698ec53049",
+      "process": {},
+      "xicPath": "assets/xic/hdr_lck_i.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "hdr_lckc",
+      "width": 60,
+      "height": 60,
+      "bpp": 1,
+      "contentHash": "1dbd265882ca00ab85bedea9a9edc0dc4a02d838135f33d4956318e2d0b982c9",
+      "process": {},
+      "xicPath": "assets/xic/hdr_lckc.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "hdr_lckc_i",
+      "width": 60,
+      "height": 60,
+      "bpp": 1,
+      "contentHash": "09467cc3ae7c028ecb798aaefd0eb77407e7a9e4fe3a662413bb063a53836db7",
+      "process": {},
+      "xicPath": "assets/xic/hdr_lckc_i.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "hdr_mgr",
+      "width": 60,
+      "height": 60,
+      "bpp": 1,
+      "contentHash": "892ea8a7c31583f71a861c5b6cc1747a232362be01fe59f4d3f4ebf02cec6085",
+      "process": {},
+      "xicPath": "assets/xic/hdr_mgr.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "hdr_mgr_i",
+      "width": 60,
+      "height": 60,
+      "bpp": 1,
+      "contentHash": "2d60f0e55a0638bcd6a965e554a6151a588ef4a7f081791e5d7409b30ead9852",
+      "process": {},
+      "xicPath": "assets/xic/hdr_mgr_i.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "inbox",
+      "width": 104,
+      "height": 84,
+      "bpp": 1,
+      "contentHash": "dd7fcd5fbd73cc192e2ece47acc80202d88be3c505126a06552c91deb4760fe2",
+      "process": {},
+      "xicPath": "assets/xic/inbox.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "inbox_c",
+      "width": 104,
+      "height": 84,
+      "bpp": 1,
+      "contentHash": "bfdee907c472218ca4297d76c990af1c857d329766f40393b4d7b73d7f442b79",
+      "process": {},
+      "xicPath": "assets/xic/inbox_c.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "plus",
+      "width": 36,
+      "height": 36,
+      "bpp": 1,
+      "contentHash": "d0f513871b6f449438521442bc2ae64d479fe63cbf7208e44d03d13a240c22b7",
+      "process": {},
+      "xicPath": "assets/xic/plus.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "plus_i",
+      "width": 36,
+      "height": 36,
+      "bpp": 1,
+      "contentHash": "ec863296baafc1f6acc3be6fa06df8798d6754d0bf3978cc1ab9c03101ab6a2a",
+      "process": {},
+      "xicPath": "assets/xic/plus_i.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    }
+  ],
+  "exportedAt": "2026-12-14T07:17:59.649Z"
+}
